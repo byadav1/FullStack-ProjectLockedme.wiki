@@ -1,17 +1,16 @@
-Welcome to the FullStack-ProjectLockedme wiki! 
-
+# Welcome to the FullStack-ProjectLockedme wiki! 
 The project is to provide following option to user group
+### Generic features and three operations: 
+> Retrieving the file names in an ascending order
+### Business-level operations:
+> Option to add a user specified file to the application
+> Option to delete a user specified file from the application
+> Option to search a user specified file from the application
+> Navigation option to close the current execution context and return to the main context
 
-Generic features and three operations: 
+# GIT hub link for sprint planning
+https://github.com/byadav1/FullStack-ProjectLockedme/blob/main/LockedmE-SprintPlanning-UserStories.xlsx
 
-Retrieving the file names in an ascending order
+#Flow Chart and Algorithms
 
-Business-level operations:
-
-Option to add a user specified file to the application
-
-Option to delete a user specified file from the application
-
-Option to search a user specified file from the application
-
-Navigation option to close the current execution context and return to the main context
+#Final specification document 

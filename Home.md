@@ -11,6 +11,6 @@ The project is to provide following option to user group
 # GIT hub link for sprint planning
 https://github.com/byadav1/FullStack-ProjectLockedme/blob/main/LockedmE-SprintPlanning-UserStories.xlsx
 
-#Flow Chart and Algorithms
+# Flow Chart and Algorithms
 
-#Final specification document 
+# Final specification document 
